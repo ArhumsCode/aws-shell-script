@@ -17,7 +17,7 @@
 set -x
 
 #list s3 buckets
-echo "Print list of s3 buckets"
+echo "Print list of s3 buckets bam."
 aws s3 ls > resourceTracker
 
 # list EC2 instances
