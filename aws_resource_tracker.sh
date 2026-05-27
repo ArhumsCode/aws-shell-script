@@ -17,15 +17,15 @@
 set -x
 
 #list s3 buckets
-echo "Print list of s3 buckets bam."
+echo "Print list of s3 buckets. Shows usage information."
 aws s3 ls > resourceTracker
 
 # list EC2 instances
-echo "Print list of ec2 buckets"
+echo "Print list of ec2 instances. Shows usage information."
 aws ec2 describe-instances >> resourceTracker
 
 # list Lambda functions
-echo "Print list of lambda functions."
+echo "Print list of lambda functions. Shows usage information."
 aws lambda list-functions >> resourceTracker
 
 #list IAM Users
